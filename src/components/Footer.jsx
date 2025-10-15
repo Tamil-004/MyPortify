@@ -1,0 +1,15 @@
+import React from 'react'
+
+const Footer = () => {
+  return (
+    <footer className='py-4 px-6 border-t border-teal-900 bg-gradient-to-r from-[#01191d] to-[#0F3325]'>
+        <div className='container mx-auto text-center'>
+            <p className='text-white text-sm'>@2025 All Rights reserved</p>
+
+        </div>
+        
+    </footer>
+  )
+}
+
+export default Footer
